@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Insights Report</title><style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f8fafc;color:#0f172a;margin:0}
+main{max-width:1000px;margin:0 auto;padding:40px 20px} h1{margin:0} .sub{color:#64748b}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:24px 0}
+.kpi{background:#fff;border-radius:12px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.kpi span{font-size:.8rem;color:#64748b} .kpi b{display:block;font-size:1.4rem;color:#2563eb}
+.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px} img{width:100%} li{margin:6px 0}
+@media(max-width:700px){.kpis,.row{grid-template-columns:1fr 1fr}}</style></head><body><main>
+<h1>📊 Sales Insights Report</h1><p class="sub">Generated 03 Dec 2026 · 18,266 clean order lines</p>
+<div class="kpis"><div class='kpi'><span>Total revenue</span><b>$1,509,997</b></div><div class='kpi'><span>Orders</span><b>18,266</b></div><div class='kpi'><span>Customers</span><b>2,497</b></div><div class='kpi'><span>Avg order value</span><b>$82.67</b></div><div class='kpi'><span>YoY growth</span><b>19.3%</b></div></div>
+<div class="card"><h3>Key insights</h3><ul><li>Revenue grew <b>19.3%</b> year over year.</li><li>The best month was <b>December 2025</b> with $107,590 in revenue.</li><li>November and December bring in <b>25%</b> of yearly revenue, so stock and marketing should be planned early.</li><li><b>Electronics</b> is the largest category (34.0% of revenue), followed by Home & Kitchen (21.0%).</li><li>Weekends earn <b>27%</b> more per day than weekdays.</li><li><b>Website</b> drives 54.3% of revenue, while Mobile App accounts for 35.1%.</li></ul></div>
+<div class="card"><img src="figures/monthly_revenue.png" alt="Monthly revenue"></div>
+<div class="card"><img src="figures/category_trend.png" alt="Revenue by category"></div>
+<div class="row"><div class="card"><img src="figures/top_products.png" alt="Top products"></div><div class="card"><img src="figures/weekday.png" alt="Weekday revenue"></div></div>
+<div class="row"><div class="card"><img src="figures/region_share.png" alt="Region share"></div>
+<div class="card"><h3>Data cleaning</h3><ul><li>Raw rows: 18,505</li><li>Duplicates removed: 183</li>
+<li>Invalid quantities removed: 56</li><li>Missing regions labelled "Unknown": 93</li></ul></div></div>
+</main></body></html>
